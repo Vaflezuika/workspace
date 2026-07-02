@@ -1512,7 +1512,7 @@ input, textarea {
 }
 
 :root.light-theme .landing-logo .logo-text {
-    color: #ffffff;
+    color: #0f172a;
 }
 
 :root.light-theme .landing-btn {
